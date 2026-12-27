@@ -1513,7 +1513,7 @@ void emulator()
 			inputMappings->WaitForClearButtons();
 
 #if not defined(EXPERIMENTALZERO)
-			core0RefreshingScreen.Release();
+//			core0RefreshingScreen.Release();
 #endif
 		}
 	}
